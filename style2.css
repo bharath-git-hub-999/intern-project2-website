@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+  background-image: url("https://images.unsplash.com/photo-1448067686092-1f4f2070baae?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: rgba(0, 0, 0, 1);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.nav-lists {
+  display: flex;
+  list-style: none;
+}
+
+.nav-lists li {
+  margin-left: 35px;
+}
+
+.nav-lists a {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.nav-lists a:hover {
+  color: #38bdf8;
+}
+
+.main {
+  height: 600px;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.main-box h1 {
+  font-size: 48px;
+  margin-bottom: 22px;
+}
+
+.main-box p {
+  font-size: 40px;
+}
+
+.main-box button {
+  margin-top: 25px;
+  padding: 12px 30px;
+  font-size: 20px;
+  font-weight: 600px;
+  border-radius: 25px;
+  background: aqua;
+  color: black;
+  border: 2px solid black;
+}
+
+.myimg img{
+    display: flex;
+    border: 3px solid #333;
+    border-radius: 50%;
+    float:right;
+    margin-left: 500px;
+}
+.about {
+  padding: 80px;
+  text-align: justify;
+  letter-spacing: 2px;
+}
+
+.about-box h2 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+  text-align: center;
+}
+
+.about-box h3 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+
+
+.tech {
+  padding: 80px;
+  text-align: center;
+}
+
+.tech h2 {
+  font-size: 35px;
+  margin-bottom: 50px;
+  color: #38bdf8;
+}
+
+.skills {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.fundamentals h3{
+    margin-top: 40px;
+    font-size: 40px;
+}
+.fundamentals h4{
+    text-decoration: underline;
+    font-size: 50px;
+    margin-top: 30px;
+    color: #38bdf8;
+}
+
+.hobbies{
+    display: flex;
+    justify-content: space-evenly;
+    height: 100px;
+    margin-top: 40px;
+}
+.hobbies h5{
+    font-size: 45px;
+    margin-top: 12px;
+}
+.hobbies h1{
+    font-size:50px ;
+    color: #38bdf8;
+}
+.tech-box {
+  width: 110px;
+  padding: 30px;
+  background: rgba(128, 128, 128, 0.4);
+  border-radius: 14px;
+  margin-top: 20px;
+}
+
+.tech-box p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.tech-box:hover {
+  background: rgb(109, 109, 185);
+}
+
+.project {
+  padding: 80px;
+  text-align: center;
+}
+
+.project h1 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #38bdf8;
+}
+
+.project-box {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.pbox {
+  width: 350px;
+  background: rgba(128, 128, 128, 0.4);
+  border-radius: 15px;
+  padding-bottom: 20px;
+  margin-right: 10px;
+}
+
+.pbox h4 {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.pbox p {
+  font-size: 16px;
+}
+
+.pbox button {
+  margin-top: 18px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background: #38bdf8;
+  font-size: 20px;
+}
+
+.last {
+  padding: 80px;
+  text-align: center;
+}
+
+.last h1 {
+  font-size: 43px;
+  color: #38bdf8;
+  margin-bottom: 12px;
+  
+}
+
+.last h2 {
+  font-size: 35px;
+  margin-bottom: 40px;
+}
+
+.biggbox {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.last-box input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.last-box textarea {
+  width: 250px;
+  padding: 10px;
+  border-radius: 8px;
+  /* margin-left: 95px; */
+  font-size: 20px;
+  margin-right: 50px;
+}
+
+.last-box button {
+  background: #38bdf8;
+  padding: 10px 30px;
+  border-radius: 20px;
+  display: flex;
+  /* margin-left: 70px */
+  margin-top: 12px;
+}
+
+/* .footer {
+  height: 200px;
+  padding: 30px;
+  background: black;
+  text-align: center;
+} */
+
+
+.last-box h3{
+    font-size: 35px;
+}
+
+
+.footer {
+  background-color: black;
+  height: 110px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer a {
+  color: #38bdf8;
+  text-decoration: none;
+  margin: 13px;
+}
+
+.resume button{
+    padding: 20px 30px;
+    background-color: #38bdf8;
+    border-radius: 10px;
+}
